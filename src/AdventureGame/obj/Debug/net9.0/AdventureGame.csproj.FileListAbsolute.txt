@@ -1,0 +1,15 @@
+C:\AdventureGameCSharp\src\AdventureGame\bin\Debug\net9.0\AdventureGame.exe
+C:\AdventureGameCSharp\src\AdventureGame\bin\Debug\net9.0\AdventureGame.deps.json
+C:\AdventureGameCSharp\src\AdventureGame\bin\Debug\net9.0\AdventureGame.runtimeconfig.json
+C:\AdventureGameCSharp\src\AdventureGame\bin\Debug\net9.0\AdventureGame.dll
+C:\AdventureGameCSharp\src\AdventureGame\bin\Debug\net9.0\AdventureGame.pdb
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\AdventureGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\AdventureGame.AssemblyInfoInputs.cache
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\AdventureGame.AssemblyInfo.cs
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\AdventureGame.csproj.CoreCompileInputs.cache
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\AdventureGame.sourcelink.json
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\AdventureGame.dll
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\refint\AdventureGame.dll
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\AdventureGame.pdb
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\AdventureGame.genruntimeconfig.cache
+C:\AdventureGameCSharp\src\AdventureGame\obj\Debug\net9.0\ref\AdventureGame.dll
